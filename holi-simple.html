@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate personalized Holi wishes and share with your loved ones!">
+    <meta name="keywords" content="Holi Wishes, Happy Holi, Holi Generator, Holi 2026">
+    <meta name="author" content="Prabhat Kumar">
+    <title>Holi Wishes 2026 - Generate & Share Colorful Messages</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-pink: #FF69B4;
+            --primary-yellow: #FFD700;
+            --primary-blue: #00CED1;
+            --primary-green: #32CD32;
+            --primary-purple: #9370DB;
+            --bg-light: #FFF5F7;
+            --text-light: #333;
+            --card-bg: rgba(255, 255, 255, 0.8);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(128deg, var(--primary-pink), var(--primary-yellow), var(--primary-blue), var(--primary-green));
+            background-size: 400% 400%;
+            animation: gradientShift 17s ease-in-out infinite;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 105, 180, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(0, 206, 209, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(255, 215, 0, 0.3) 0%, transparent 50%);
+            animation: floatingGlow 10s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes floatingGlow {
+
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.8;
+                transform: scale(1.1);
+            }
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .header h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            color: white;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3),
+                0 0 30px rgba(255, 105, 180, 0.6),
+                0 0 60px rgba(0, 206, 209, 0.4);
+            margin-bottom: 10px;
+            animation: textGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes textGlow {
+
+            0%,
+            100% {
+                text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3),
+                    0 0 30px rgba(255, 105, 180, 0.6),
+                    0 0 60px rgba(0, 206, 209, 0.4);
+            }
+
+            50% {
+                text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3),
+                    0 0 40px rgba(255, 105, 180, 0.8),
+                    0 0 80px rgba(0, 206, 209, 0.6);
+            }
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.95);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Ad Space */
+        .ad-space {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2),
+                0 0 40px rgba(255, 105, 180, 0.2);
+            border: 2px dashed rgba(255, 105, 180, 0.5);
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 1.1rem;
+            animation: fadeIn 1s ease;
+            transition: all 0.3s ease;
+        }
+
+        .ad-space:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3),
+                0 0 60px rgba(255, 105, 180, 0.4);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Main Card */
+        .main-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3),
+                0 0 60px rgba(255, 105, 180, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .main-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-yellow), var(--primary-blue));
+            border-radius: 26px;
+            opacity: 0;
+            z-index: -1;
+            transition: opacity 0.4s ease;
+        }
+
+        .main-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4),
+                0 0 80px rgba(255, 105, 180, 0.4);
+        }
+
+        .main-card:hover::before {
+            opacity: 0.5;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: titlePulse 2s ease-in-out infinite;
+            filter: drop-shadow(0 2px 8px rgba(255, 105, 180, 0.3));
+        }
+
+        @keyframes titlePulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        /* Wish Generator */
+        .wishes-input-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .wishes-input {
+            flex: 1;
+            min-width: 250px;
+            padding: 18px 25px;
+            border: 2px solid var(--primary-pink);
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            background: white;
+            color: var(--text-light);
+            transition: all 0.3s ease;
+        }
+
+        .wishes-input:focus {
+            outline: none;
+            box-shadow: 0 0 20px rgba(255, 105, 180, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .generate-btn {
+            padding: 18px 35px;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-purple));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+        }
+
+        .generate-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.5),
+                0 0 30px rgba(255, 105, 180, 0.6);
+        }
+
+        .generate-btn:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .wish-output {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            font-size: 1.3rem;
+            text-align: center;
+            color: var(--text-light);
+            min-height: 120px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            line-height: 1.8;
+            gap: 20px;
+        }
+
+        .share-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .share-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .share-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .share-whatsapp {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+        }
+
+        .share-facebook {
+            background: linear-gradient(135deg, #1877F2, #0C63D4);
+        }
+
+        .share-twitter {
+            background: linear-gradient(135deg, #1DA1F2, #0d8bd9);
+        }
+
+        .share-copy {
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
+        }
+
+        /* Countdown Timer */
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background: white;
+            border-radius: 20px;
+            padding: 30px 25px;
+            min-width: 120px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1),
+                0 0 30px rgba(255, 105, 180, 0.1);
+            border: 2px solid transparent;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .countdown-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 20px;
+            padding: 2px;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-yellow), var(--primary-blue));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .countdown-item:hover::before {
+            opacity: 1;
+        }
+
+        .countdown-item:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2),
+                0 0 40px rgba(255, 105, 180, 0.4);
+        }
+
+        .countdown-number {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 10px;
+            animation: numberPulse 1s ease-in-out infinite;
+        }
+
+        @keyframes numberPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .countdown-label {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        /* Music Player */
+        .music-player {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .music-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .music-icon {
+            font-size: 3rem;
+            color: var(--primary-pink);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .music-details h3 {
+            color: var(--text-light);
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        .music-details p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .play-pause-btn {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: none;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-purple));
+            color: white;
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+        }
+
+        .play-pause-btn:hover {
+            transform: scale(1.15) rotate(5deg);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.6),
+                0 0 40px rgba(255, 105, 180, 0.8);
+        }
+
+        .play-pause-btn:active {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 0.95rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer i {
+            color: var(--primary-pink);
+            filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.8));
+        }
+
+        /* Confetti Canvas */
+        #confettiCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* Floating Particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .particles .particle {
+            position: absolute;
+            border-radius: 50%;
+            animation: floatParticle 15s infinite ease-in-out;
+        }
+
+        @keyframes floatParticle {
+
+            0%,
+            100% {
+                transform: translateY(0) translateX(0) scale(1);
+                opacity: 0.6;
+            }
+
+            50% {
+                transform: translateY(-100px) translateX(50px) scale(1.2);
+                opacity: 0.8;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .wishes-input-group {
+                flex-direction: column;
+            }
+
+            .wishes-input {
+                width: 100%;
+            }
+
+            .generate-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .music-player {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .countdown-item {
+                padding: 20px 15px;
+                min-width: 100px;
+            }
+
+            .countdown-number {
+                font-size: 2.5rem;
+            }
+
+            .countdown-label {
+                font-size: 0.8rem;
+            }
+
+            .main-card {
+                padding: 25px;
+            }
+
+            .share-buttons {
+                gap: 10px;
+            }
+
+            .share-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            body::before {
+                display: none;
+            }
+
+            .ad-space {
+                min-height: 100px;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Small Mobile Devices */
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .header p {
+                font-size: 1rem;
+            }
+
+            .main-card {
+                padding: 20px;
+                border-radius: 20px;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+                margin-bottom: 20px;
+            }
+
+            .wishes-input {
+                padding: 15px 20px;
+                font-size: 1rem;
+                min-width: 100%;
+            }
+
+            .generate-btn {
+                padding: 15px 25px;
+                font-size: 1rem;
+            }
+
+            .wish-output {
+                padding: 20px;
+                font-size: 1.1rem;
+                min-height: 80px;
+            }
+
+            .countdown-container {
+                gap: 10px;
+            }
+
+            .countdown-item {
+                padding: 15px 10px;
+                min-width: 70px;
+            }
+
+            .countdown-number {
+                font-size: 1.8rem;
+            }
+
+            .countdown-label {
+                font-size: 0.7rem;
+                letter-spacing: 0.5px;
+            }
+
+            .share-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .share-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .music-player {
+                padding: 20px;
+            }
+
+            .music-icon {
+                font-size: 2rem;
+            }
+
+            .music-details h3 {
+                font-size: 1.1rem;
+            }
+
+            .music-details p {
+                font-size: 0.85rem;
+            }
+
+            .play-pause-btn {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+
+            .ad-space {
+                padding: 15px;
+                min-height: 80px;
+                font-size: 0.85rem;
+            }
+
+            .footer {
+                font-size: 0.85rem;
+                padding: 15px;
+            }
+
+            /* Reduce particle size on small screens */
+            .particles .particle {
+                display: none;
+            }
+        }
+
+        /* Medium Tablets */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .container {
+                max-width: 750px;
+            }
+
+            .header h1 {
+                font-size: 2.5rem;
+            }
+
+            .countdown-container {
+                gap: 15px;
+            }
+
+            .countdown-item {
+                min-width: 110px;
+                padding: 25px 20px;
+            }
+
+            .countdown-number {
+                font-size: 2.8rem;
+            }
+
+            .main-card {
+                padding: 35px;
+            }
+        }
+
+        /* Large Screens */
+        @media (min-width: 1025px) {
+            .container {
+                max-width: 900px;
+            }
+
+            .main-card:hover {
+                transform: translateY(-10px) scale(1.02);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Floating Particles -->
+    <div class="particles"></div>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Happy Holi 2026 🎨</h1>
+        <p>Create Beautiful Wishes & Share with Friends</p>
+    </div>
+
+    <div class="container">
+        <!-- Top Ad Space -->
+        <div class="ad-space">
+            <i class="fas fa-ad"></i> &nbsp; Advertisement Space (728x90)
+        </div>
+
+        <!-- Wish Generator Card -->
+        <div class="main-card">
+            <h2 class="section-title">✨ Generate Holi Wishes ✨</h2>
+
+            <div class="wishes-input-group">
+                <input type="text" id="nameInput" placeholder="Enter your name" class="wishes-input">
+                <button id="generateWishBtn" class="generate-btn">
+                    <span>Generate Wish</span>
+                    <i class="fas fa-magic"></i>
+                </button>
+            </div>
+
+            <div id="wishOutput" class="wish-output">
+                <div id="wishText"></div>
+                <div id="shareButtons" class="share-buttons" style="display: none;">
+                    <button class="share-btn share-whatsapp" onclick="shareOnWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button class="share-btn share-facebook" onclick="shareOnFacebook()">
+                        <i class="fab fa-facebook"></i>
+                        <span>Facebook</span>
+                    </button>
+                    <button class="share-btn share-twitter" onclick="shareOnTwitter()">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </button>
+                    <button class="share-btn share-copy" onclick="copyToClipboard()">
+                        <i class="fas fa-copy"></i>
+                        <span>Copy</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Countdown Timer Card -->
+        <div class="main-card">
+            <h2 class="section-title">⏰ Holi 2026 Countdown ⏰</h2>
+
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Middle Ad Space -->
+        <div class="ad-space">
+            <i class="fas fa-ad"></i> &nbsp; Advertisement Space (728x90)
+        </div>
+
+        <!-- Music Player Card -->
+        <div class="main-card">
+            <h2 class="section-title">🎵 Holi Music 🎵</h2>
+
+            <div class="music-player">
+                <div class="music-info">
+                    <i class="fas fa-music music-icon"></i>
+                    <div class="music-details">
+                        <h3>Holi Festival Song</h3>
+                        <p>Traditional Holi Music</p>
+                    </div>
+                </div>
+
+                <button id="playPauseBtn" class="play-pause-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Bottom Ad Space -->
+        <div class="ad-space">
+            <i class="fas fa-ad"></i> &nbsp; Advertisement Space (728x90)
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>Made with <i class="fas fa-heart"></i> by <strong>Prabhat Kumar</strong></p>
+        <p>&copy; 2026 Holi Wishes. All rights reserved.</p>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script>
+        // ========================================
+        // Confetti Animation
+        // ========================================
+        const canvas = document.getElementById('confettiCanvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        let confettiParticles = [];
+
+        class ConfettiParticle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height - canvas.height;
+                this.w = Math.random() * 10 + 5;
+                this.h = Math.random() * 5 + 3;
+                this.color = ['#FF69B4', '#FFD700', '#00CED1', '#32CD32', '#FF6347', '#9370DB'][Math.floor(Math.random() * 6)];
+                this.rotation = Math.random() * 360;
+                this.rotationSpeed = Math.random() * 10 - 5;
+                this.speed = Math.random() * 3 + 2;
+                this.drift = Math.random() * 2 - 1;
+            }
+
+            update() {
+                this.y += this.speed;
+                this.x += this.drift;
+                this.rotation += this.rotationSpeed;
+
+                if (this.y > canvas.height) {
+                    this.y = -10;
+                    this.x = Math.random() * canvas.width;
+                }
+            }
+
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.rotation * Math.PI / 180);
+                ctx.fillStyle = this.color;
+                ctx.fillRect(-this.w / 2, -this.h / 2, this.w, this.h);
+                ctx.restore();
+            }
+        }
+
+        function createConfetti(count = 100) {
+            confettiParticles = [];
+            for (let i = 0; i < count; i++) {
+                confettiParticles.push(new ConfettiParticle());
+            }
+        }
+
+        function animateConfetti() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            confettiParticles.forEach(particle => {
+                particle.update();
+                particle.draw();
+            });
+
+            requestAnimationFrame(animateConfetti);
+        }
+
+        // Start confetti on page load
+        createConfetti(50);
+        animateConfetti();
+
+        // Resize canvas on window resize
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        // ========================================
+        // Create Floating Particles
+        // ========================================
+        const particlesContainer = document.querySelector('.particles');
+        const colors = ['#FF69B4', '#FFD700', '#00CED1', '#32CD32', '#FF6347', '#9370DB'];
+
+        function createParticles() {
+            for (let i = 0; i < 20; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+
+                const size = Math.random() * 60 + 20;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                particle.style.opacity = Math.random() * 0.5 + 0.2;
+                particle.style.animationDelay = Math.random() * 5 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        createParticles();
+
+        // ========================================
+        // Holi Wishes Generator
+        // ========================================
+        const nameInput = document.getElementById('nameInput');
+        const generateWishBtn = document.getElementById('generateWishBtn');
+        const wishOutput = document.getElementById('wishOutput');
+        const wishText = document.getElementById('wishText');
+        const shareButtons = document.getElementById('shareButtons');
+
+        const wishes = [
+            "May your life be filled with colors of joy and happiness! 🎨",
+            "Wishing you a Holi full of sweet moments and colorful memories! 🌈",
+            "May this festival of colors bring endless joy to your life! 💖",
+            "Let the colors of Holi spread the message of peace and happiness! ✨",
+            "May your life be as colorful and joyful as the festival of Holi! 🎉",
+            "Wishing you success, health, and prosperity this Holi! 🙏",
+            "May the vibrant colors of Holi fill your heart with love and laughter! ❤️",
+            "Have a blessed and joyful Holi celebration! 🎊"
+        ];
+
+        let currentWish = '';
+
+        generateWishBtn.addEventListener('click', () => {
+            const name = nameInput.value.trim();
+
+            if (!name) {
+                wishText.innerHTML = '<i class="fas fa-exclamation-circle"></i> Please enter your name first!';
+                wishText.style.color = '#FF6347';
+                shareButtons.style.display = 'none';
+                return;
+            }
+
+            const randomWish = wishes[Math.floor(Math.random() * wishes.length)];
+            currentWish = `Happy Holi, ${name}! ${randomWish}`;
+
+            wishText.innerHTML = `
+                <strong>Happy Holi, ${name}!</strong><br>
+                ${randomWish}
+            `;
+            wishText.style.color = '';
+            shareButtons.style.display = 'flex';
+
+            // Add animation
+            wishOutput.style.animation = 'none';
+            setTimeout(() => {
+                wishOutput.style.animation = 'fadeInUp 0.6s ease';
+            }, 10);
+
+            // Trigger confetti
+            createConfetti(120);
+            setTimeout(() => createConfetti(50), 4000);
+        });
+
+        // Allow Enter key to generate wish
+        nameInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                generateWishBtn.click();
+            }
+        });
+
+        // ========================================
+        // Countdown Timer to Holi 2026
+        // ========================================
+        const holiDate = new Date('March 14, 2026 00:00:00').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = holiDate - now;
+
+            if (distance < 0) {
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        // Update countdown immediately and every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // ========================================
+        // Share Functions
+        // ========================================
+        function shareOnWhatsApp() {
+            const text = encodeURIComponent(currentWish);
+            window.open(`https://wa.me/?text=${text}`, '_blank');
+        }
+
+        function shareOnFacebook() {
+            const text = encodeURIComponent(currentWish);
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}&quote=${text}`, '_blank');
+        }
+
+        function shareOnTwitter() {
+            const text = encodeURIComponent(currentWish);
+            window.open(`https://twitter.com/intent/tweet?text=${text}`, '_blank');
+        }
+
+        function copyToClipboard() {
+            navigator.clipboard.writeText(currentWish).then(() => {
+                const copyBtn = document.querySelector('.share-copy span');
+                const originalText = copyBtn.textContent;
+                copyBtn.textContent = 'Copied!';
+                copyBtn.parentElement.style.background = 'linear-gradient(135deg, #32CD32, #228B22)';
+
+                setTimeout(() => {
+                    copyBtn.textContent = originalText;
+                    copyBtn.parentElement.style.background = 'linear-gradient(135deg, var(--primary-purple), var(--primary-pink))';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy:', err);
+                alert('Failed to copy to clipboard');
+            });
+        }
+
+        // ========================================
+        // Music Player
+        // ========================================
+        const playPauseBtn = document.getElementById('playPauseBtn');
+        let isPlaying = false;
+
+        playPauseBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+
+            if (isPlaying) {
+                playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                console.log('Music playing...');
+            } else {
+                playPauseBtn.innerHTML = '<i class="fas fa-play"></i>';
+                console.log('Music paused.');
+            }
+        });
+
+        // Console message
+        console.log('%c🎨 Happy Holi 2026! 🌈', 'font-size: 24px; color: #FF69B4; font-weight: bold;');
+    </script>
+</body>
+
+</html>
